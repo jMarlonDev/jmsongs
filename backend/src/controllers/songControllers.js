@@ -40,7 +40,7 @@ export async function updateSongController(request, response) {
     const songData = request.body;
 
     try {
-        const song = await songService.updateSong(id, body);
+        const song = await songService.updateSong(id, songData);
         response.status(200).json(song);
     } catch (error) {
         response.status(400).json({error: error.message});
