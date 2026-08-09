@@ -8,6 +8,6 @@ router.post("/", createSongController);
 router.get("/", getAllSongsController);
 router.get("/:id", getSongByIdController);
 router.put("/:id", updateSongController);
-router.delete(":id", deleteSongController);
+router.delete("/:id", deleteSongController);
 
 export default router;
